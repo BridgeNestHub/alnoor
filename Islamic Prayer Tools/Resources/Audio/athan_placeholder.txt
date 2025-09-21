@@ -1,0 +1,21 @@
+This is a placeholder for the athan.mp3 file.
+
+To complete the audio notification feature:
+1. Add an actual athan.mp3 file to this Resources/Audio directory
+2. Add the file to your Xcode project bundle
+3. Ensure the file is included in the app target
+
+The audio file should be:
+- Format: MP3
+- Duration: 30-60 seconds (typical athan length)
+- Quality: Good audio quality for prayer call
+- Name: athan.mp3
+
+You can find Islamic athan audio files from:
+- Islamic audio websites
+- Mosque recordings
+- Islamic apps with open-source audio
+- Creative Commons Islamic audio collections
+
+Make sure you have proper licensing for any audio file you use.
+/Users/rokme/Desktop/Project/prayer/prayer-app-web/client/public/athan copy.mp3
